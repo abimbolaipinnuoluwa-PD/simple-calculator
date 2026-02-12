@@ -1,0 +1,53 @@
+<!-- For the user interface structure with required inputs, buttons and display -->
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+        <!-- <title>Document</title> -->
+        <title>Simple Calculator</title>
+
+        <!-- Google Fonts -->
+        <link href="https:\\fonts.googleapis.com\css2?family=Roboto&family=Garamond&family=Times+New+Roman&display=swap" rel="stylesheet">
+        
+        <link rel="stylesheet" href="src/css/styles.css">
+
+    </head>
+    <body>
+        <!-- Container here -->
+        <!-- <div id="calc">
+            <div id="content" class="container"> -->
+        <div id="calc">
+            <!-- <div class="container"> -->
+            <div>
+                <div class="calculator-container">
+                    <h1> 
+                        Simple <span>Calculator</span> 
+                    </h1>
+                    <div class="calc-textbox" id="numbers-key">
+                        <p>
+                            <input type="text" id="number1" placeholder="Enter the First number">
+                            <input type="text" id="number2" placeholder="Input the Second number">
+                        </p>
+                    </div>
+                    <!-- All html elements inside container are added here -->
+                    <div class="buttons">
+                        <button type="button" onclick="calculate('add')">Add ➕(+)</button>
+                        <button type="button" onclick="calculate('subtract')">Subtract ➖(-)</button>
+                        <button type="button" onclick="calculate('multiply')">Multiply ✖️(x)</button>
+                        <button type="button" onclick="calculate('divide')">Divide ➗(÷)</button>
+                    </div>
+                    <div id="result-area" class="result">
+                        <!-- <div id="result-area"> -->
+                        <br>
+                        Result will appear here: <span id="result-text">0</span>
+                    </div>
+                </div>
+            </div>
+            <script src="src/js/script.js"></script>
+        </div>
+
+        <script type="text/javascript" src="src/js/script.js"></script>
+    </body>
+</html>
